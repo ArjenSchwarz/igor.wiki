@@ -1,0 +1,31 @@
+Apart from the global settings, your configuration depends on the plugins you have enabled. Please see the list of plugins for what you can configure there.
+
+# Providing the configuration
+
+There are 3 ways to provide configuration to Igor.
+
+## config.yml
+
+Using YAML, you can have a config.yml file placed in the same directory as Igor. As the most human readable option, that is the way examples are shown in this wiki.
+
+## config.json
+
+If you prefer to use JSON, you can create a config.json file instead and store the documentation in there.
+
+## environment variable
+
+Mainly intended for use with the [Docker container](https://hub.docker.com/r/arjenschwarz/igor), you can provide the configuration by way of an environment variable called `IGOR_CONFIG`. This needs to be provided as JSON.
+
+# Global configuration
+
+The global configuration options are:
+
+* token: the API token provided by Slack
+* blacklist (optional): A list of plugins you want to disable. Don't use this together with the whitelist.
+* whitelist (optional): A list of plugins you want to enable, if you use this every plugin not in here will be disabled. Don't use this together with the whitelist
+
+```yaml
+token: YOUR_SLACK_TOKEN
+blacklist: ["weather"]
+whitelist: ["status"]
+```
