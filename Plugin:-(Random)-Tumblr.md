@@ -1,6 +1,6 @@
 The (Random) Tumblr plugin provides an image and caption randomly from a Tumblr. The Tumblrs it uses are configured in the configuration file.
 
-Shortname: tumblr
+Short name: tumblr
 
 # Commands
 
