@@ -9,11 +9,11 @@ The weather plugin provides information about the current weather and can do for
 
 * apitoken: The API key you requested from <openweathermap.org>
 * defaultcity: The default city you wish to return results for
-* units: What unit system you wish to use, metric or imperial. This defaults to metric.
+* units: What unit system you wish to use, *metric* or *imperial*. This defaults to metric.
 
 ```yaml
 weather:
-  apitoken: API_TOKEN
-  defaultcity: Melbourne,AU
-  units: metric
+  apitoken: "API_TOKEN"
+  defaultcity: "Melbourne,AU"
+  units: "metric"
 ```
