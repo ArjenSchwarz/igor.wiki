@@ -2,4 +2,8 @@ Igor is a plugin driven Slack "Slash Command bot". That means it doesn't act lik
 
 # How to start
 
-You can use Igor by running it as an [AWS Lambda function](/Lambda) or in [server mode](/Server). There is also a [Docker container](https://hub.docker.com/r/arjenschwarz/igor) available.
+You can use Igor by [running it](Running-Igor) as an AWS Lambda function or in server mode. There is also a [Docker container](https://hub.docker.com/r/arjenschwarz/igor) available.
+
+Once you know how you wish to use it, have a look at the [configuration](Configuration) and the list of available plugins.
+
+Installation of Igor depends on the way you wish to run it. Please see the [installation page](Installation) for the details.
