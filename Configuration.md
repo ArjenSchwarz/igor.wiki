@@ -20,9 +20,9 @@ Mainly intended for use with the [Docker container](https://hub.docker.com/r/arj
 
 The global configuration options are:
 
-* token: the API token provided by Slack
-* blacklist (optional): A list of plugins you want to disable. Don't use this together with the whitelist.
-* whitelist (optional): A list of plugins you want to enable, if you use this every plugin not in here will be disabled. Don't use this together with the whitelist
+* token: the API token provided by Slack.
+* blacklist (optional): A list of the short names of the plugins you want to disable. Don't use this together with the whitelist.
+* whitelist (optional): A list of short names of the plugins you want to enable, if you use this every plugin not in here will be disabled. Don't use this together with the blacklist.
 
 ```yaml
 token: YOUR_SLACK_TOKEN
