@@ -1,5 +1,7 @@
 The status plugin provides status information about various services.
 
+Short name: status
+
 # Commands
 
 * status: When no arguments are given, it will provide status information about the supported services.
