@@ -2,6 +2,8 @@ The Remember plugin lets Igor remember interesting links and images for you.
 
 This requires DynamoDB. That means you will need to create a DynamoDB table (I recommend going with the minimum 1 read and 1 write capacity, and only increase this if you find it necessary). You will also need to ensure that the Role you gave your Igor Lambda function has read and write access to this table.
 
+The primary key for the table needs to be **name**.
+
 # Commands
 
 * remember [name] [url]: Stores the url under the provided name
