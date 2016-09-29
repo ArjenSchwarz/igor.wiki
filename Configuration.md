@@ -22,12 +22,16 @@ The global configuration options are:
 
 * token: the API token provided by Slack.
 * kms (optional): A boolean indicating whether any tokens and/or passwords are encrypted using AWS KMS.
+* defaultlanguage (optional): The name of the fallback language, this needs to be one that is defined in the language directory, defaults to "english".
+* languagedir (optional): The location of the language files, defaults to "language".
 * blacklist (optional): A list of the short names of the plugins you want to disable. Don't use this together with the whitelist.
 * whitelist (optional): A list of short names of the plugins you want to enable, if you use this every plugin not in here will be disabled. Don't use this together with the blacklist.
 
 ```yaml
 token: YOUR_SLACK_TOKEN
 kms: true
+defaultlanguage: english
+languagedir: language
 blacklist: ["weather"]
 whitelist: ["status"]
 ```
