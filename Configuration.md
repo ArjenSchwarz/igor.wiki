@@ -21,11 +21,13 @@ Mainly intended for use with the [Docker container](https://hub.docker.com/r/arj
 The global configuration options are:
 
 * token: the API token provided by Slack.
+* kms (optional): A boolean indicating whether any tokens and/or passwords are encrypted using AWS KMS.
 * blacklist (optional): A list of the short names of the plugins you want to disable. Don't use this together with the whitelist.
 * whitelist (optional): A list of short names of the plugins you want to enable, if you use this every plugin not in here will be disabled. Don't use this together with the blacklist.
 
 ```yaml
 token: YOUR_SLACK_TOKEN
+kms: true
 blacklist: ["weather"]
 whitelist: ["status"]
 ```
